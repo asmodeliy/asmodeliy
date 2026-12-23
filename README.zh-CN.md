@@ -1,39 +1,63 @@
-[English](README.md) | 简体中文 | [한국어](README.ko.md)
+<p align="center"><img src="images/banner.svg" width="100%" alt="asmodeliy. Functional safety for semiconductors. Apps for guitar and the gym."></p>
 
-我从事半导体功能安全和可靠性工作，也编写工作中用得到的工具。业余时间做弹吉他和健身用的应用。
+<p align="center"><a href="README.md">English</a> · 简体中文 · <a href="README.ko.md">한국어</a></p>
 
 ## 应用
 
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://asmodeliy.github.io/pedalcue/zh/"><img src="images/pedalcue.png" width="100%" alt="PedalCue"></a>
-
-**PedalCue**. 顽声 VALETON GP-5 吉他效果器的安卓舞台控制器，附带修改过的开源固件。Java、JavaScript、C。
-
-[试用](https://asmodeliy.github.io/pedalcue/zh/) · [代码](https://github.com/asmodeliy/pedalcue)
+<a href="https://asmodeliy.github.io/pedalcue/zh/"><img src="images/pedalcue-zh.webp" width="100%" alt="PedalCue"></a>
+<h3>PedalCue</h3>
+<p>按歌曲段落切换顽声 VALETON GP-5 效果器的预设。附带修改过的开源固件，可在效果器屏幕上显示歌名。</p>
+<p><a href="https://asmodeliy.github.io/pedalcue/zh/"><b>在浏览器中试用</b></a> · <a href="https://github.com/asmodeliy/pedalcue">代码</a></p>
 </td>
 <td width="50%" valign="top">
-<a href="https://asmodeliy.github.io/rackpal/zh/"><img src="images/rackpal.png" width="100%" alt="Rackpal"></a>
-
-**Rackpal**. 离线可用的安卓健身记录应用，也可以通过蓝牙和同伴一起练。JavaScript、Capacitor。
-
-[试用](https://asmodeliy.github.io/rackpal/zh/) · [代码](https://github.com/asmodeliy/rackpal)
+<a href="https://asmodeliy.github.io/rackpal/zh/"><img src="images/rackpal-zh.webp" width="100%" alt="Rackpal"></a>
+<h3>Rackpal</h3>
+<p>离线可用的安卓健身记录应用。可以一个人练，也可以用蓝牙连接两部手机。</p>
+<p><a href="https://asmodeliy.github.io/rackpal/zh/"><b>在浏览器中试用</b></a> · <a href="https://github.com/asmodeliy/rackpal">代码</a></p>
 </td>
 </tr>
 </table>
 
 ## 工作
 
-- **ISO 26262 功能安全**：面向车规芯片和 IP，编写安全计划、FMEA、FTA、DFA、FMEDA 和安全档案。曾为一款 ASIL B IP 从零建立流程，并处理完 TÜV SÜD 评审提出的全部问题。
-- **可靠性与失效分析**：HTOL、ESD、闩锁等 JEDEC 试验，再用 X 射线、微光显微镜和切片查找失效原因。
-- **实验室自动化**：用 LabVIEW 在一个程序里控制示波器、FPGA、电源和温控设备，不同电压和温度下的测量时间缩短到原来的三分之一以下。
-- **封闭网络内的工具**：约 50 人使用的质量管理系统、IP 交付物自动检查，以及用本地语言模型检索文档。
+<table>
+<tr>
+<td width="50%" valign="top">
+<img src="images/safety.svg" width="56" alt="">
+<h3>功能安全</h3>
+<p>面向车规芯片和 IP 的 ISO 26262：FMEA、FTA、DFA、FMEDA 和安全档案。为一款 ASIL B IP 从零建立流程，并关闭了 TÜV SÜD 评审的全部问题。</p>
+</td>
+<td width="50%" valign="top">
+<img src="images/failure.svg" width="56" alt="">
+<h3>可靠性与失效分析</h3>
+<p>HTOL、ESD、闩锁等 JEDEC 试验。芯片失效时，用 X 射线、微光显微镜和切片查找原因。</p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<img src="images/lab.svg" width="56" alt="">
+<h3>实验室自动化</h3>
+<p>用一个 LabVIEW 程序控制示波器、FPGA、电源和温控设备，测量时间缩短到原来的三分之一以下。</p>
+</td>
+<td width="50%" valign="top">
+<img src="images/closed.svg" width="56" alt="">
+<h3>封闭网络内的工具</h3>
+<p>约 50 人使用的质量管理系统、IP 交付物自动检查，以及用本地语言模型检索文档。</p>
+</td>
+</tr>
+</table>
 
-## FuSa Studio
+### FuSa Studio
 
-用于 ISO 26262 项目的离线桌面工作台。支持需求双向追溯、FMEDA 指标计算、故障树和安全档案编辑，可导出 Word 和 Excel。使用 Electron、React、TypeScript、Rust 和 SQLite，有 1,230 个自动化测试。代码未公开。
+用于 ISO 26262 项目的离线桌面工作台：需求双向追溯、FMEDA 指标、故障树、安全档案，可导出 Word 和 Excel。使用 Electron、React、TypeScript、Rust 和 SQLite，有 1,230 个自动化测试。代码未公开。
 
 ## 语言和工具
 
-TypeScript、JavaScript、Rust、Java、Python、C、LabVIEW、SQLite、Podman
+<p><img src="https://img.shields.io/badge/TypeScript-3178c6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" height="28"> <img src="https://img.shields.io/badge/JavaScript-f7df1e?style=for-the-badge&logo=javascript&logoColor=15171c" alt="JavaScript" height="28"> <img src="https://img.shields.io/badge/Rust-b7410e?style=for-the-badge&logo=rust&logoColor=white" alt="Rust" height="28"> <img src="https://img.shields.io/badge/Java-e76f00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" height="28"> <img src="https://img.shields.io/badge/Python-3776ab?style=for-the-badge&logo=python&logoColor=white" alt="Python" height="28"> <img src="https://img.shields.io/badge/C-5c6bc0?style=for-the-badge&logo=c&logoColor=white" alt="C" height="28"> <img src="https://img.shields.io/badge/React-087ea4?style=for-the-badge&logo=react&logoColor=white" alt="React" height="28"> <img src="https://img.shields.io/badge/Electron-47848f?style=for-the-badge&logo=electron&logoColor=white" alt="Electron" height="28"> <img src="https://img.shields.io/badge/SQLite-0f80cc?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite" height="28"> <img src="https://img.shields.io/badge/Podman-892ca0?style=for-the-badge&logo=podman&logoColor=white" alt="Podman" height="28"> <img src="https://img.shields.io/badge/LabVIEW-f4c62f?style=for-the-badge" alt="LabVIEW" height="28"> <img src="https://img.shields.io/badge/Android-3ddc84?style=for-the-badge&logo=android&logoColor=15171c" alt="Android" height="28"></p>
+
+## 联系方式
+
+<a href="mailto:rillerosion@gmail.com"><img src="https://img.shields.io/badge/rillerosion%40gmail.com-e87a2c?style=for-the-badge&logo=gmail&logoColor=white" alt="rillerosion@gmail.com" height="28"></a>

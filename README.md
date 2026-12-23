@@ -1,39 +1,63 @@
-English | [简体中文](README.zh-CN.md) | [한국어](README.ko.md)
+<p align="center"><img src="images/banner.svg" width="100%" alt="asmodeliy. Functional safety for semiconductors. Apps for guitar and the gym."></p>
 
-I work on functional safety and reliability for semiconductors, and I write the tools that work needs. In my spare time I build apps for playing guitar and lifting weights.
+<p align="center">English · <a href="README.zh-CN.md">简体中文</a> · <a href="README.ko.md">한국어</a></p>
 
 ## Apps
 
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://asmodeliy.github.io/pedalcue/"><img src="images/pedalcue.png" width="100%" alt="PedalCue"></a>
-
-**PedalCue**. An Android stage controller for the Valeton GP-5 guitar pedal, with a patched open firmware. Java, JavaScript, C.
-
-[Try it](https://asmodeliy.github.io/pedalcue/) · [Code](https://github.com/asmodeliy/pedalcue)
+<a href="https://asmodeliy.github.io/pedalcue/"><img src="images/pedalcue-en.webp" width="100%" alt="PedalCue"></a>
+<h3>PedalCue</h3>
+<p>Switches Valeton GP-5 guitar pedal presets by song part. Comes with a patched open firmware that shows song names on the pedal.</p>
+<p><a href="https://asmodeliy.github.io/pedalcue/"><b>Try it in the browser</b></a> · <a href="https://github.com/asmodeliy/pedalcue">Code</a></p>
 </td>
 <td width="50%" valign="top">
-<a href="https://asmodeliy.github.io/rackpal/"><img src="images/rackpal.png" width="100%" alt="Rackpal"></a>
-
-**Rackpal**. A gym log for Android that works offline, with an optional partner over Bluetooth. JavaScript, Capacitor.
-
-[Try it](https://asmodeliy.github.io/rackpal/) · [Code](https://github.com/asmodeliy/rackpal)
+<a href="https://asmodeliy.github.io/rackpal/"><img src="images/rackpal-en.webp" width="100%" alt="Rackpal"></a>
+<h3>Rackpal</h3>
+<p>A gym log for Android that works offline. Train alone, or pair two phones over Bluetooth.</p>
+<p><a href="https://asmodeliy.github.io/rackpal/"><b>Try it in the browser</b></a> · <a href="https://github.com/asmodeliy/rackpal">Code</a></p>
 </td>
 </tr>
 </table>
 
 ## Work
 
-- **ISO 26262 functional safety** for automotive chips and IP: safety plans, FMEA, FTA, DFA, FMEDA and safety cases. I set up the process for an ASIL B IP block where none existed and answered the findings of a TÜV SÜD review until all were closed.
-- **Reliability and failure analysis**: JEDEC tests such as HTOL, ESD and latch-up, then X-ray, emission microscopy and cross-sections to find out why a part failed.
-- **Lab automation** in LabVIEW: oscilloscopes, FPGAs, power supplies and temperature controllers run from one program. Measurements across voltage and temperature took less than a third of the time.
-- **Tools for closed networks**: a quality management system for about 50 people, automatic checks of IP deliveries, and document search with local language models.
+<table>
+<tr>
+<td width="50%" valign="top">
+<img src="images/safety.svg" width="56" alt="">
+<h3>Functional safety</h3>
+<p>ISO 26262 for automotive chips and IP: FMEA, FTA, DFA, FMEDA and safety cases. I set up the process for an ASIL B IP block from nothing and closed every finding of a TÜV SÜD review.</p>
+</td>
+<td width="50%" valign="top">
+<img src="images/failure.svg" width="56" alt="">
+<h3>Reliability and failure analysis</h3>
+<p>JEDEC tests such as HTOL, ESD and latch-up. When a part fails, X-ray, emission microscopy and cross-sections to find out why.</p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<img src="images/lab.svg" width="56" alt="">
+<h3>Lab automation</h3>
+<p>One LabVIEW program runs the oscilloscope, FPGA, power supply and temperature controller. Measurements take less than a third of the time.</p>
+</td>
+<td width="50%" valign="top">
+<img src="images/closed.svg" width="56" alt="">
+<h3>Tools for closed networks</h3>
+<p>A quality management system for about 50 people, automatic checks of IP deliveries, and document search with local language models.</p>
+</td>
+</tr>
+</table>
 
-## FuSa Studio
+### FuSa Studio
 
-An offline desktop workspace for ISO 26262 projects. It traces requirements both ways, calculates FMEDA metrics, edits fault trees and safety cases, and exports to Word and Excel. Electron, React, TypeScript, Rust and SQLite, with 1,230 automated tests. The code is not public.
+An offline desktop workspace for ISO 26262 projects: two-way requirement tracing, FMEDA metrics, fault trees, safety cases, and Word and Excel export. Built with Electron, React, TypeScript, Rust and SQLite, with 1,230 automated tests. The code is not public.
 
 ## Languages and tools
 
-TypeScript, JavaScript, Rust, Java, Python, C, LabVIEW, SQLite, Podman
+<p><img src="https://img.shields.io/badge/TypeScript-3178c6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" height="28"> <img src="https://img.shields.io/badge/JavaScript-f7df1e?style=for-the-badge&logo=javascript&logoColor=15171c" alt="JavaScript" height="28"> <img src="https://img.shields.io/badge/Rust-b7410e?style=for-the-badge&logo=rust&logoColor=white" alt="Rust" height="28"> <img src="https://img.shields.io/badge/Java-e76f00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" height="28"> <img src="https://img.shields.io/badge/Python-3776ab?style=for-the-badge&logo=python&logoColor=white" alt="Python" height="28"> <img src="https://img.shields.io/badge/C-5c6bc0?style=for-the-badge&logo=c&logoColor=white" alt="C" height="28"> <img src="https://img.shields.io/badge/React-087ea4?style=for-the-badge&logo=react&logoColor=white" alt="React" height="28"> <img src="https://img.shields.io/badge/Electron-47848f?style=for-the-badge&logo=electron&logoColor=white" alt="Electron" height="28"> <img src="https://img.shields.io/badge/SQLite-0f80cc?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite" height="28"> <img src="https://img.shields.io/badge/Podman-892ca0?style=for-the-badge&logo=podman&logoColor=white" alt="Podman" height="28"> <img src="https://img.shields.io/badge/LabVIEW-f4c62f?style=for-the-badge" alt="LabVIEW" height="28"> <img src="https://img.shields.io/badge/Android-3ddc84?style=for-the-badge&logo=android&logoColor=15171c" alt="Android" height="28"></p>
+
+## Contact
+
+<a href="mailto:rillerosion@gmail.com"><img src="https://img.shields.io/badge/rillerosion%40gmail.com-e87a2c?style=for-the-badge&logo=gmail&logoColor=white" alt="rillerosion@gmail.com" height="28"></a>
