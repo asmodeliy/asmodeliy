@@ -1,4 +1,4 @@
-<p align="center"><img src="images/banner.svg" width="100%" alt="asmodeliy. Semiconductor design and quality. Apps for guitar and the gym."></p>
+<p align="center"><img src="images/banner.svg" width="100%" alt="ronnie. Semiconductor design and quality. Apps for guitar and the gym."></p>
 
 <p align="center">English · <a href="README.zh-CN.md">简体中文</a> · <a href="README.ko.md">한국어</a></p>
 
